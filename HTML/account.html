@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Account Information</title>
+  <link rel="stylesheet" href="account.css">
+</head>
+<body>
+  <div class="account-page">
+    <div class="account-card">
+
+        <a href="index.html">Go To Home</a></br></br>
+      <h2>My Account</h2>
+
+      <!-- User Info Form -->
+      <form class="info-form" id="account-form">
+        
+        <!-- Profile Picture -->
+        <div class="profile-section">
+  <img id="profile-pic" src="" alt="Profile Picture">
+  <label for="profile-upload" class="upload-label">Change Profile Picture</label>
+  <input type="file" id="profile-upload" name="profile_pic" accept="image/*">
+  <span id="file-name" class="file-name">No file selected</span>
+</div>
+
+        <!-- Username -->
+        <div class="form-group">
+          <label for="username">Username</label>
+          <input type="text" id="username" name="username" value="JohnDoe">
+        </div>
+
+        <!-- Email -->
+        <div class="form-group">
+          <label for="email">Email</label>
+          <input type="email" id="email" name="email" value="johndoe@example.com">
+        </div>
+
+        <!-- Password -->
+        <div class="form-group">
+          <label for="password">Password</label>
+          <input type="password" id="password" name="password" placeholder="Enter new password">
+        </div>
+
+        <!-- Update Button -->
+        <button type="submit" class="update-btn">Update Information</button>
+      </form>
+    </div>
+  </div>
+  <script src="../JS/account.js"></script>
+</body>
+</html>
